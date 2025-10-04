@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.cl-avatarBox {
+  --size: 2.5rem;
+  width: var(--size);
+  height: var(--size);
+}
